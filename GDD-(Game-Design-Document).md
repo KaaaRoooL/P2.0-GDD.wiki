@@ -2,8 +2,8 @@
 
 * Nombre del juego: Kairy and the marine nymph
 * Motor gráfico: Unreal Engine 4 (5?)
-* Género: acción, rpg, mundo abierto.
-* Plataformas objetivo: PC, PS5, Xbox.
+* Género: acción, rpg, mundo abierto, aventura.
+* Plataformas objetivo: PC, PS5.
 * Estilo gráfico: 3D.
 * Ambientación:
 * Sinopsis: 
@@ -70,6 +70,7 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 ## PERSONAJES ## 
 
 * ### Personaje principal ###
+
 * ### Enemigos ### 
 
 ## SISTEMA DE COMBATE ## 
