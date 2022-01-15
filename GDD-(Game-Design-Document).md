@@ -40,6 +40,9 @@ Ghost of Tsushima es un juego de acción-aventura. Jugado desde una perspectiva 
 Los jugadores pueden enfrentarse directamente con enemigos usando armas como la katana, wakizashi, tantō, yumi, etc. a menudo desmembrándolos.​ También pueden encadenar una serie de ataques fatales después de resaltar a los enemigos. Alternativamente, pueden utilizar el sigilo para evadir a los enemigos y golpearlos en silencio.
 
 ## Kena: Bridge of Spirits ##
+<img src="https://pivigames.blog/wp-content/uploads/2021/09/Kena-Bridge-of-Spirits-PC-PiviGames-min.jpg" alt="KN1" width="400px">
+<img src="http://www.fmpalihue.com/uploads/noticias/sony-lanzar-m-s-juegos-indies-en-ps5.jpg" alt="KN2" width="400px">
+
 **Kena: Bridge of Spirits** es un videojuego desarrollado y publicado por Ember Lab.
 
 Es un juego de acción y aventuras que se juega desde una perspectiva en tercera persona . El jugador controla a Kena, una joven guía espiritual con habilidades mágicas. En combate, el jugador usa el bastón de Kena para ataques ligeros, pesados ​​y cargados. Una mejora transforma el bastón en un arco, que se puede usar para atacar a los enemigos, actuar como un gancho de agarre o golpear cristales para resolver acertijos. Al defenderse de los enemigos, el jugador puede activar la habilidad de pulso de Kena, que actúa como un escudo y tiene un medidor de salud que se agota cuando es atacado; también sirve para proporcionar pistas y activar objetos, y una mejora permite al jugador correr hacia adelante, lo que puede usarse para atravesar barreras hacia el Reino de los Espíritus, esquivar ataques y aturdir a los enemigos, y encarnar a los espíritus enemigos. Activar la habilidad de pulso antes de un ataque aturde al enemigo. El jugador también gana la capacidad de usar bombas espirituales, que se pueden usar para hacer flotar rocas brillantes para plataformas o como un ataque contra los enemigos.
