@@ -73,6 +73,12 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 
 * ### Enemigos ### 
 
+## OBJETOS ## 
+* ### Armas ###
+* ### Armaduras ###
+* ### Pociones ###
+
+
 ## SISTEMA DE COMBATE ## 
 
 * ### Mecánicas básicas de combate ### 
