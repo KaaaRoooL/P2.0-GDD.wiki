@@ -63,6 +63,7 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 ## MECÁNICAS BÁSICAS ## 
 
 * ### Cámara ### 
+> > Perspectiva en tercera persona
 
 * ### Controles ### 
 
@@ -84,6 +85,9 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 ## SISTEMA DE COMBATE ## 
 
 * ### Mecánicas básicas de combate ### 
+
+* ### Habilidades ### 
+
 
 ## MUNDOS ## 
 
