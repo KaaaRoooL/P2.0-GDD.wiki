@@ -73,6 +73,8 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 
 * ### Enemigos ### 
 
+* ### Mascotas ### 
+
 ## OBJETOS ## 
 * ### Armas ###
 * ### Armaduras ###
