@@ -5,8 +5,7 @@
 * Género: acción, rpg, mundo abierto, aventura.
 * Plataformas objetivo: PC, PS5.
 * Estilo gráfico: 3D.
-* Ambientación:
-* Sinopsis: 
+* Sinopsis: Kairy, una joven de un pequeño pueblo, parte en busca de la ninfa marina. ¿Será buena o mala? Ven a descubrirlo.
 * Público: +16
 
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
@@ -66,7 +65,7 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 > > Perspectiva en tercera persona
 
 * ### Controles ### 
-
+> > * PS5:
 
 ## PERSONAJES ## 
 
@@ -80,6 +79,7 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 * ### Armas ###
 * ### Armaduras ###
 * ### Pociones ###
+* ### Monturas ###
 
 
 ## SISTEMA DE COMBATE ## 
