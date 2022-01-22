@@ -66,8 +66,19 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 * **Opciones**: 
 * **Salir**: salir del juego.
 
+### Menú de pausa ###
+<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Menu_Pausa.jpg" alt="MenuPausa" width="600px"></p>
+<p align="center"><i>Ejemplo menú pausa</i></p>
+
+
+* **Cargar juego**: cargar juego creado.
+* **Guardar partida**: guardar el progreso de la partida.
+* **Opciones**: 
+* **Menú principal**: volver al menú principal.
 
 ## REGLAS BÁSICAS ## 
+
+### Condiciones de victoria y derrota ###
 
 
 ## MECÁNICAS BÁSICAS ## 
@@ -80,17 +91,72 @@ Perspectiva en tercera persona
 
 ## PERSONAJES ## 
 
-* ### Personaje principal ###
+### Personaje principal ###
 
-* ### Enemigos ### 
+### Enemigos ### 
 
-* ### Mascotas ### 
+### Mascotas ### 
+
 
 ## OBJETOS ## 
-* ### Armas ###
-* ### Armaduras ###
-* ### Pociones ###
-* ### Monturas ###
+### Armas ###
+* Katana:
+
+* Arco:
+
+
+### Armaduras ###
+
+
+
+
+### Pociones ###
+* **Queimada**: poción de vida. Se utiliza para obtener el 50% de la salud total. Para su elaboración se necesitan varios ingredientes().
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Vida/Vida_1.png" alt="Vida1" width="200px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Vida/Vida_2.png" alt="Vida2" width="192px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Vida/Vida_3.png" alt="Vida3" width="162px">
+</p>
+<p align="center"><i>Ejemplo poción de vida</i></p>
+
+
+* **Licor café**: poción de maná. Se utiliza para obtener el 50% del maná total. Para su elaboración se necesitan varios ingredientes().
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Man%C3%A1/Mana_1.png" alt="Mana1" width="200px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Man%C3%A1/Mana_2.png" alt="Mana2" width="209px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Man%C3%A1/Mana_3.png" alt="Mana3" width="181px">
+</p>
+<p align="center"><i>Ejemplo poción de maná</i></p>
+
+
+* **Licor de hierbas**: poción de ataque. Se utiliza para obtener el 50% más de ataque. Para su elaboración se necesitan varios ingredientes().
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Ataque/Ataque_1.png" alt="Ataque1" width="200px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Ataque/Ataque_2.png" alt="Ataque2" width="182px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Ataque/Ataque_3.png" alt="Ataque3" width="165px">
+</p>
+<p align="center"><i>Ejemplo poción de ataque</i></p>
+
+* **Crema de orujo**: poción de defensa. Se utiliza para obtener el 50% más de defensa. Para su elaboración se necesitan varios ingredientes().
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Defensa/Defensa_1.png" alt="Defensa1" width="200px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Defensa/Defensa_2.png" alt="Defensa2" width="162px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Defensa/Defensa_3.png" alt="Defensa3" width="181px">
+</p>
+<p align="center"><i>Ejemplo poción de defensa</i></p>
+
+Los ingredientes para las pociones se podrán conseguir en los cofres.
+
+### Cofres ###
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Cofres/Cofre_1.png" alt="Cofre1" width="200px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Cofres/Cofre_2.png" alt="Cofre2" width="263px">
+</p>
+<p align="center"><i>Ejemplo de cofres</i></p>
+
+En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar pociones.
+
+### Monturas ###
 
 
 ## SISTEMA DE COMBATE ## 
