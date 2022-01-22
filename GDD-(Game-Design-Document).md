@@ -11,8 +11,8 @@
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
 ## Assassin's Creed: Valhalla ##
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV1.jpg" alt="ACV1" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV2.jpg" alt="ACV2" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV1.jpg" alt="ACV1" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV2.jpg" alt="ACV2" width="450px">
 </p>
 
 **Assassin's Creed Valhalla** es un videojuego desarrollado por Ubisoft Montreal y publicado por Ubisoft. 
@@ -28,8 +28,8 @@ Valhalla es un juego de un solo jugador, pero incluye componentes en línea con 
 
 ## Ghost of Tsushima ##
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT1.jpg" alt="GOT1" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT2.jpg" alt="GOT2" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT1.jpg" alt="GOT1" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT2.jpg" alt="GOT2" width="450px">
 </p>
 
 **Ghost of Tsushima** es un videojuego de acción-aventura desarrollado por Sucker Punch Productions y publicado por Sony Interactive Entertainment para PlayStation 4 y PlayStation 5.
@@ -42,8 +42,8 @@ Los jugadores pueden enfrentarse directamente con enemigos usando armas como la 
 
 ## Kena: Bridge of Spirits ##
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_1.jpg" alt="KN1" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_2.jpg" alt="KN2" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_1.jpg" alt="KN1" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_2.jpg" alt="KN2" width="450px">
 </p>
 
 **Kena: Bridge of Spirits** es un videojuego desarrollado y publicado por Ember Lab.
@@ -102,8 +102,8 @@ Perspectiva en tercera persona
 ### Mascotas ### 
 * Gato:
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_1.jpg" alt="Gato1" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_2.jpg" alt="Gato2" width="562px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_1.jpg" alt="Gato1" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_2.jpg" alt="Gato2" width="450px">
 </p>
 <p align="center"><i>Ejemplo mascota gato</i></p>
 
