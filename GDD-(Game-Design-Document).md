@@ -10,8 +10,8 @@
 
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
 ## Assassin's Creed: Valhalla ##
-<img src="https://compass-ssl.xbox.com/assets/d7/29/d7299dda-c153-4b60-9040-a6266b22ffd6.jpg?n=Assassins-Creed-Valhalla_GLP-Page-Hero-0_NCSA_1083x609_02.jpg" alt="ACV1" width="400px">
-<img src="https://i.blogs.es/f39ce0/acv_screen_launch_eivor-and-raven_201109_12.01pm_cet_paris-time/1366_2000.jpg" alt="ACV2" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV1.jpg" alt="ACV1" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV2.jpg" alt="ACV2" width="400px">
 
 
 **Assassin's Creed Valhalla** es un videojuego desarrollado por Ubisoft Montreal y publicado por Ubisoft. 
@@ -26,8 +26,8 @@ Valhalla es un juego de un solo jugador, pero incluye componentes en línea con 
 
 
 ## Ghost of Tsushima ##
-<img src="https://sm.ign.com/t/ign_es/screenshot/default/got-keyart-80677_3tev.1280.jpg" alt="GOT1" width="400px">
-<img src="https://comunidadvirtuals.com/wp-content/uploads/2019/11/1572868945_maxresdefault.jpg" alt="GOT2" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT1.jpg" alt="GOT1" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT2.jpg" alt="GOT2" width="400px">
 
 
 **Ghost of Tsushima** es un videojuego de acción-aventura desarrollado por Sucker Punch Productions y publicado por Sony Interactive Entertainment para PlayStation 4 y PlayStation 5.
@@ -39,8 +39,8 @@ Ghost of Tsushima es un juego de acción-aventura. Jugado desde una perspectiva 
 Los jugadores pueden enfrentarse directamente con enemigos usando armas como la katana, wakizashi, tantō, yumi, etc. a menudo desmembrándolos.​ También pueden encadenar una serie de ataques fatales después de resaltar a los enemigos. Alternativamente, pueden utilizar el sigilo para evadir a los enemigos y golpearlos en silencio.
 
 ## Kena: Bridge of Spirits ##
-<img src="https://pivigames.blog/wp-content/uploads/2021/09/Kena-Bridge-of-Spirits-PC-PiviGames-min.jpg" alt="KN1" width="400px">
-<img src="http://www.fmpalihue.com/uploads/noticias/sony-lanzar-m-s-juegos-indies-en-ps5.jpg" alt="KN2" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_1.jpg" alt="KN1" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_2.jpg" alt="KN2" width="400px">
 
 **Kena: Bridge of Spirits** es un videojuego desarrollado y publicado por Ember Lab.
 
