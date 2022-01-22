@@ -62,7 +62,7 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 ## INTERFACES ##
 ### Menú principal ###
 <p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Menu/Menu.png" alt="Menu" width="550px"></p>
-<p align="center"><i>Ejemplo menú</i></p>
+<p align="center"><i>Ejemplo menú principal</i></p>
 
 
 * **Nuevo juego**: crear nueva partida.
