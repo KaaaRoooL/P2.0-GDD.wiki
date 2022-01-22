@@ -93,11 +93,20 @@ Perspectiva en tercera persona
 ### Controles ### 
 * PS5:
 
+
+* PC:
+
 ## PERSONAJES ## 
 
 ### Personaje principal ###
+* Kairy:
 
-### Enemigos ### 
+### Enemigos ###
+
+* 
+
+* Jefe final:
+
 
 ### Mascotas ### 
 * Gato:
@@ -213,14 +222,27 @@ En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar
 </p>
 <p align="center"><i>Ejemplo montura lobo</i></p>
 
+
+### Reliquias ###
+
+Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder encontrar a la ninfa marina. 
+
 ## SISTEMA DE COMBATE ## 
 
-* ### Mecánicas básicas de combate ### 
+### Mecánicas básicas de combate ### 
 
-* ### Habilidades ### 
-
+### Habilidades ### 
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades_2.jpg" alt="ArbolHabilidades2" width="500px">
+</p>
+<p align="center"><i>Ejemplo árbol habilidades</i></p>
 
 ## MUNDOS ## 
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundos.jpg" alt="Mundos" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundos</i></p>
 
 
 
