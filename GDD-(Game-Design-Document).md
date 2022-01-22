@@ -233,8 +233,8 @@ Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder
 
 ### Habilidades ### 
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades_2.jpg" alt="ArbolHabilidades2" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades_2.jpg" alt="ArbolHabilidades2" width="400px">
 </p>
 <p align="center"><i>Ejemplo árbol habilidades</i></p>
 
