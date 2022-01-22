@@ -10,9 +10,10 @@
 
 # 2. INFLUENCIAS PARA LA ELABORACIÓN DEL VIDEOJUEGO # 
 ## Assassin's Creed: Valhalla ##
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV1.jpg" alt="ACV1" width="400px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV2.jpg" alt="ACV2" width="400px">
-
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV1.jpg" alt="ACV1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Valhalla/ACV2.jpg" alt="ACV2" width="500px">
+</p>
 
 **Assassin's Creed Valhalla** es un videojuego desarrollado por Ubisoft Montreal y publicado por Ubisoft. 
 
@@ -26,9 +27,10 @@ Valhalla es un juego de un solo jugador, pero incluye componentes en línea con 
 
 
 ## Ghost of Tsushima ##
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT1.jpg" alt="GOT1" width="400px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT2.jpg" alt="GOT2" width="400px">
-
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT1.jpg" alt="GOT1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Ghost%20of%20Tsushima/GOT2.jpg" alt="GOT2" width="500px">
+</p>
 
 **Ghost of Tsushima** es un videojuego de acción-aventura desarrollado por Sucker Punch Productions y publicado por Sony Interactive Entertainment para PlayStation 4 y PlayStation 5.
 
@@ -39,8 +41,10 @@ Ghost of Tsushima es un juego de acción-aventura. Jugado desde una perspectiva 
 Los jugadores pueden enfrentarse directamente con enemigos usando armas como la katana, wakizashi, tantō, yumi, etc. a menudo desmembrándolos.​ También pueden encadenar una serie de ataques fatales después de resaltar a los enemigos. Alternativamente, pueden utilizar el sigilo para evadir a los enemigos y golpearlos en silencio.
 
 ## Kena: Bridge of Spirits ##
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_1.jpg" alt="KN1" width="400px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_2.jpg" alt="KN2" width="400px">
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_1.jpg" alt="KN1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_2.jpg" alt="KN2" width="500px">
+</p>
 
 **Kena: Bridge of Spirits** es un videojuego desarrollado y publicado por Ember Lab.
 
@@ -57,7 +61,7 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 
 ## INTERFACES ##
 ### Menú principal ###
-<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Menu/Menu.png" alt="Menu" width="600px"></p>
+<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Menu/Menu.png" alt="Menu" width="550px"></p>
 <p align="center"><i>Ejemplo menú</i></p>
 
 
@@ -67,7 +71,7 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 * **Salir**: salir del juego.
 
 ### Menú de pausa ###
-<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Menu_Pausa.jpg" alt="MenuPausa" width="600px"></p>
+<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Menu_Pausa.jpg" alt="MenuPausa" width="550px"></p>
 <p align="center"><i>Ejemplo menú pausa</i></p>
 
 
@@ -96,14 +100,42 @@ Perspectiva en tercera persona
 ### Enemigos ### 
 
 ### Mascotas ### 
+* Gato:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_1.jpg" alt="Gato1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_2.jpg" alt="Gato2" width="562px">
+</p>
+<p align="center"><i>Ejemplo mascota gato</i></p>
 
+* Zorro:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Zorro_1.jpg" alt="Zorro1" width="500px">
+</p>
+<p align="center"><i>Ejemplo mascota zorro</i></p>
+
+* Perro:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Perro_1.jpg" alt="Perro1" width="500px">
+</p>
+<p align="center"><i>Ejemplo mascota perro</i></p>
+
+Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 
 ## OBJETOS ## 
 ### Armas ###
 * Katana:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Katanas/Katana_1.png" alt="Katana1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Katanas/Katana_2.png" alt="Katana2" width="377px">
+</p>
+<p align="center"><i>Ejemplo katana</i></p>
 
 * Arco:
-
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Arcos/Arco_1.png" alt="Arco1" width="227px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Arcos/Arco_2.png" alt="Arco2" width="500px">
+</p>
+<p align="center"><i>Ejemplo arco</i></p>
 
 ### Armaduras ###
 
@@ -157,7 +189,29 @@ Los ingredientes para las pociones se podrán conseguir en los cofres.
 En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar pociones.
 
 ### Monturas ###
+* Caballo:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Caballo.png" alt="Caballo" width="300px">
+</p>
+<p align="center"><i>Ejemplo montura caballo</i></p>
 
+* Unicornio:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Unicornio.png" alt="Unicornio" width="500px">
+</p>
+<p align="center"><i>Ejemplo montura unicornio</i></p>
+
+* Ciervo:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Ciervo.png" alt="Ciervo" width="300px">
+</p>
+<p align="center"><i>Ejemplo montura ciervo</i></p>
+
+* Lobo:
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Lobo.jpg" alt="Lobo" width="500px">
+</p>
+<p align="center"><i>Ejemplo montura lobo</i></p>
 
 ## SISTEMA DE COMBATE ## 
 
