@@ -53,7 +53,18 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
 
+Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acción en el que controlaremos a una joven llamada Kairy , la cual vive en un pequeño pueblo donde se cuenta la leyenda de la ninfa marina (Maruxaina), los habitantes del pueblo y sus alrededores están divididos en dos bandos: los que creen que la ninfa es buena y los que creen que es mala, Kairy partirá en su busca para descubrirlo.
+
 ## INTERFACES ##
+### Menú principal ###
+<p align="center"><img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Menu/Menu.png" alt="Menu" width="600px"></p>
+<p align="center"><i>Ejemplo menú</i></p>
+
+
+* **Nuevo juego**: crear nueva partida.
+* **Cargar juego**: cargar juego creado.
+* **Opciones**: 
+* **Salir**: salir del juego.
 
 
 ## REGLAS BÁSICAS ## 
@@ -61,11 +72,11 @@ El jugador tiene la tarea de recolectar pequeños compañeros espirituales conoc
 
 ## MECÁNICAS BÁSICAS ## 
 
-* ### Cámara ### 
-> > Perspectiva en tercera persona
+### Cámara ### 
+Perspectiva en tercera persona
 
-* ### Controles ### 
-> > * PS5:
+### Controles ### 
+* PS5:
 
 ## PERSONAJES ## 
 
