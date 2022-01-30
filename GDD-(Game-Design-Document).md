@@ -146,8 +146,8 @@ Perspectiva en tercera persona
 * Habitantes de los pueblos: habrá dos bandos (los que creen que la ninfa es buena y los que no)
 
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos.jpg" alt="Bandos1" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos2.jpg" alt="Bandos2" width="454px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos.jpg" alt="Bandos1" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos2.jpg" alt="Bandos2" width="415px">
 </p>
 <p align="center"><i>Ejemplo de bandos</i></p>
 
