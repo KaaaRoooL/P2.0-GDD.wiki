@@ -105,7 +105,14 @@ Perspectiva en tercera persona
 
 * 
 
-* Jefe final:
+* Jefe final (Maruxaina): el jefe final será la Maruxaina. Tendrás que decidir si la ninfa es mala o buena, si es mala la matarás y si es buena se convertirá en tu amiga. Se localiza en el mundo San Ciprián en unas islas llamadas Os Farallóns.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Jefe%20final/Maruxaina.jpg" alt="Maruxaina" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Jefe%20final/Maruxaina2.png" alt="Maruxaina2" width="200px">
+</p>
+<p align="center"><i>Ejemplo ninfa</i></p>
+
 
 
 ### Mascotas ### 
@@ -232,7 +239,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 
 
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Monea.jpg" alt="Moneda" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Moneda.jpg" alt="Moneda" width="500px">
 </p>
 <p align="center"><i>Ejemplo de moneda</i></p>
 
@@ -315,12 +322,13 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 </p>
 <p align="center"><i>Ejemplo mundo bosque</i></p>
 
-* San Ciprián: el mundo del océano.
+* San Ciprián: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Os%20Farall%C3%B3ns.jpg" alt="Farallóns" width="422px">
 </p>
-<p align="center"><i>Ejemplo mundo océano</i></p>
+<p align="center"><i>Ejemplo mundo océano y lugar donde vive la ninfa (Os Farrallóns)</i></p>
 
 
 * Xove: el mundo del desierto.
