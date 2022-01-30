@@ -358,7 +358,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 
 ### Habilidades ### 
 
-**Kairy **tendrá un árbol de habilidades en el que se podrá mejorar características como la salud, maná, defensa y ataque.
+**Kairy** tendrá un árbol de habilidades en el que se podrá mejorar características como la salud, maná, defensa y ataque.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="400px">
@@ -422,7 +422,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
 
-Cuenta la leyenda que en las islas de Os Farallóns tiene su morada una ninfa marina (Maruxaina) con cuerpo de mujer y cola de pez. Se cree que tiene un palacio submarino entre algas, corales, lámparos y percebes, que algunos días galernosos de invierno y otros momentos de lluvia y viento que surgen de repente, se deja ver, majestuosa y dicharachera sobre la isla Sombriza, o en las cuevas de Juan el Viejo, siempre hilando con su huso sobre la roca.
+Cuenta la leyenda que en las islas de Os Farallóns tiene su morada una ninfa marina (**Maruxaina**) con cuerpo de mujer y cola de pez. Se cree que tiene un palacio submarino entre algas, corales, lámparos y percebes, que algunos días galernosos de invierno y otros momentos de lluvia y viento que surgen de repente, se deja ver, majestuosa y dicharachera sobre la isla Sombriza, o en las cuevas de Juan el Viejo, siempre hilando con su huso sobre la roca.
 
 A veces se muestra como una hermosa doncella de largos y rubios cabellos, que con sus cantos atrae y enamora a los marineros. En otras ocasiones se muestra como una fea bruja de ojos hundidos que parece quererte atrapar con sus manos de dedos largos y esmirriados. Las intenciones que tiene esta Nereida se interpretan de varias formas. 
 
