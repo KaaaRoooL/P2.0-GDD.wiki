@@ -428,3 +428,5 @@ A veces se muestra como una hermosa doncella de largos y rubios cabellos, que co
 
 Hay quien dice que es buena, que avisa de los temporales y de los peligros que guarda el mar debajo de su oleaje engañoso. Pero también hay quién asegura que su intención es siniestra, que tiene envidia de las mujeres de los marineros porque conoce la felicidad hogareña que disfrutan durante el invierno, cuando los barcos están resguardados en el estuario del río.
 
+Kairy, una joven de un pueblo pequeño, partirá en la búsqueda de la ninfa marina para resolver la leyenda. 
+
