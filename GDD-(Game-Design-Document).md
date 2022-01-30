@@ -315,6 +315,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 ### Mecánicas básicas de combate ###
 
 Atacar: Kairy atacará con la katana a sus enemigos.
+
 Defensa: Kairy esquivará los ataques para defenderse.
 
 ### Habilidades ### 
@@ -359,8 +360,8 @@ Kairy tendrá un árbol de habilidades en el que se podrá mejorar característi
 * San Ciprián: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
 
 <p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="500px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Os%20Farall%C3%B3ns.jpg" alt="Farallóns" width="422px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Os%20Farall%C3%B3ns.jpg" alt="Farallóns" width="382px">
 </p>
 <p align="center"><i>Ejemplo mundo océano y lugar donde vive la ninfa (Os Farrallóns)</i></p>
 
