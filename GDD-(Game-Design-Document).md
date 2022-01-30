@@ -1,9 +1,9 @@
 # 1. FICHA TÉCNICA #
 
 * Nombre del juego: Kairy and the marine nymph
-* Motor gráfico: Unreal Engine 4 (5?)
+* Motor gráfico: Unreal Engine 5
 * Género: acción, rpg, mundo abierto, aventura.
-* Plataformas objetivo: PC, PS5.
+* Plataformas objetivo: PS5.
 * Estilo gráfico: 3D.
 * Sinopsis: Kairy, una joven de un pequeño pueblo, parte en busca de la ninfa marina. ¿Será buena o mala? Ven a descubrirlo.
 * Público: +16
@@ -95,10 +95,8 @@ Se perderá cuando los enemigos maten a Kairy.
 Perspectiva en tercera persona
 
 ### Controles ### 
-* PS5:
+PS5:
 
-
-* PC:
 
 ## PERSONAJES ## 
 
