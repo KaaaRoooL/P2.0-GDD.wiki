@@ -123,10 +123,10 @@ Perspectiva en tercera persona
 * **Joystick derecho**: controlar cámara.
 * **L3**: correr.
 * **R3**: fijar blanco.
-* **🡨**: llamar montura.
-* **🡪**: curar.
-* **🡩**: llamar mascota.
-* **🡫**: abrir inventario.
+* **←**: llamar montura.
+* **→**: curar.
+* **↑**: llamar mascota.
+* **↓**: abrir inventario.
 * **Start**: menú de pausa.
 * **Panel táctil**: abrir mapa.
 
