@@ -67,7 +67,7 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 
 * **Nuevo juego**: crear nueva partida.
 * **Cargar juego**: cargar juego creado.
-* **Opciones**: 
+* **Opciones**: ajustes de sonido, gráficos, idioma...etc.
 * **Salir**: salir del juego.
 
 ### Menú de pausa ###
@@ -77,7 +77,7 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 
 * **Cargar juego**: cargar juego creado.
 * **Guardar partida**: guardar el progreso de la partida.
-* **Opciones**: 
+* **Opciones**: ajustes de sonido, gráficos, idioma...etc.
 * **Menú principal**: volver al menú principal.
 
 ## REGLAS BÁSICAS ## 
@@ -95,7 +95,30 @@ Se perderá cuando los enemigos maten a Kairy.
 Perspectiva en tercera persona
 
 ### Controles ### 
-PS5:
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Controles/PS5.png" alt="PS5" width="400px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Controles/Mando.jpg" alt="Mando" width="500px">
+</p>
+
+* **X**: saltar.
+* **▢**: esquivar.
+* **△**: interactuar.
+* **◯**: agacharse.
+* **L1**: cambiar arma.
+* **L2**: apuntar.
+* **R1**: ataque ligero.
+* **R2**: ataque pesado.
+* **Joystick izquierdo**: caminar .
+* **Joystick derecho**: controlar cámara.
+* **L3**: correr.
+* **R3**: fijar blanco.
+* **🡨**: llamar montura.
+* **🡪**: curar.
+* **🡩**: llamar mascota.
+* **🡫**: abrir inventario.
+* **Start**: menú de pausa.
+* **Panel táctil**: abrir mapa.
 
 
 ## PERSONAJES ## 
