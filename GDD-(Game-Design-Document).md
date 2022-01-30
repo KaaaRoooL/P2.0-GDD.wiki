@@ -152,7 +152,7 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 
 
 ### Pociones ###
-* **Queimada**: poción de vida. Se utiliza para obtener el 50% de la salud total. Para su elaboración se necesitan varios ingredientes().
+* **Queimada**: poción de vida. Se utiliza para obtener el 50% de la salud total. Para su elaboración se necesitan varios ingredientes(Café, Azúcar, Naranja, Limón y un poco de fuego).
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Vida/Vida_1.png" alt="Vida1" width="200px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Vida/Vida_2.png" alt="Vida2" width="192px">
@@ -161,7 +161,7 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 <p align="center"><i>Ejemplo poción de vida</i></p>
 
 
-* **Licor café**: poción de maná. Se utiliza para obtener el 50% del maná total. Para su elaboración se necesitan varios ingredientes().
+* **Licor café**: poción de maná. Se utiliza para obtener el 50% del maná total. Para su elaboración se necesitan varios ingredientes(Café, Azúcar, Canela, Naranja y Limón).
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Man%C3%A1/Mana_1.png" alt="Mana1" width="200px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Man%C3%A1/Mana_2.png" alt="Mana2" width="209px">
@@ -170,7 +170,7 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 <p align="center"><i>Ejemplo poción de maná</i></p>
 
 
-* **Licor de hierbas**: poción de ataque. Se utiliza para obtener el 50% más de ataque. Para su elaboración se necesitan varios ingredientes().
+* **Licor de hierbas**: poción de ataque. Se utiliza para obtener el 50% más de ataque. Para su elaboración se necesitan varios ingredientes(Ázucar, Laurel, Menta, Albahaca, Romero, Salvia, Tomillo y Canela).
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Ataque/Ataque_1.png" alt="Ataque1" width="200px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Ataque/Ataque_2.png" alt="Ataque2" width="182px">
@@ -178,7 +178,7 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 </p>
 <p align="center"><i>Ejemplo poción de ataque</i></p>
 
-* **Crema de orujo**: poción de defensa. Se utiliza para obtener el 50% más de defensa. Para su elaboración se necesitan varios ingredientes().
+* **Crema de orujo**: poción de defensa. Se utiliza para obtener el 50% más de defensa. Para su elaboración se necesitan varios ingredientes(Café, Nata, Cacao y Vainilla).
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Defensa/Defensa_1.png" alt="Defensa1" width="200px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Pociones/Defensa/Defensa_2.png" alt="Defensa2" width="162px">
@@ -186,7 +186,7 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 </p>
 <p align="center"><i>Ejemplo poción de defensa</i></p>
 
-Los ingredientes para las pociones se podrán conseguir en los cofres.
+Los ingredientes para las pociones se podrán conseguir en los cofres y por los mundos.
 
 ### Cofres ###
 <p align="center">
@@ -198,6 +198,9 @@ Los ingredientes para las pociones se podrán conseguir en los cofres.
 En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar pociones.
 
 ### Monturas ###
+
+Las monturas se utilizan para recorrer los mundos más deprisa.
+
 * Caballo:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Caballo.png" alt="Caballo" width="300px">
@@ -225,7 +228,13 @@ En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar
 
 ### Reliquias ###
 
-Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder encontrar a la ninfa marina. 
+Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder encontrar a la ninfa marina.
+
+* Moneda romana: 
+
+
+
+ 
 
 ## SISTEMA DE COMBATE ## 
 
@@ -247,3 +256,6 @@ Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder
 
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
+
+
+
