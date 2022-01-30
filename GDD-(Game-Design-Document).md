@@ -119,7 +119,7 @@ Perspectiva en tercera persona
 * **L2**: apuntar.
 * **R1**: ataque ligero.
 * **R2**: ataque pesado.
-* **Joystick izquierdo**: caminar .
+* **Joystick izquierdo**: caminar.
 * **Joystick derecho**: controlar cámara.
 * **L3**: correr.
 * **R3**: fijar blanco.
