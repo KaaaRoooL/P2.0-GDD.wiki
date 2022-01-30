@@ -109,6 +109,9 @@ Perspectiva en tercera persona
 
 
 ### Mascotas ### 
+
+Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
+
 * Gato:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_1.jpg" alt="Gato1" width="400px">
@@ -128,7 +131,6 @@ Perspectiva en tercera persona
 </p>
 <p align="center"><i>Ejemplo mascota perro</i></p>
 
-Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 
 ## OBJETOS ## 
 ### Armas ###
@@ -145,10 +147,6 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Arcos/Arco_2.png" alt="Arco2" width="500px">
 </p>
 <p align="center"><i>Ejemplo arco</i></p>
-
-### Armaduras ###
-
-
 
 
 ### Pociones ###
@@ -228,9 +226,17 @@ Las monturas se utilizan para recorrer los mundos más deprisa.
 
 ### Reliquias ###
 
-Se necesitan cinco reliquias, cada una ubicada en un mundo diferente, para poder encontrar a la ninfa marina.
+Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ubicada en un mundo diferente:
 
-* Moneda romana: 
+* Moneda romana: esta reliquia se localiza en el mundo Foz.
+
+* Torques: esta reliquia se localiza en el mundo Burela.
+
+* Figura de Sargadelos: esta reliquia se localiza en el mundo Cervo.
+
+* Tanzanita: esta reliquia se localiza en el mundo Xove.
+
+* Primer cartel del Resurrection Fest: esta reliquia se localiza en el mundo Viveiro.
 
 
 
