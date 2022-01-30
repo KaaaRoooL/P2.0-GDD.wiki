@@ -69,7 +69,7 @@ Assassin's Creed: Odyssey presenta nuevamente el combate naval, con el jugador t
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
 
-Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acción en el que controlaremos a una joven llamada Kairy , la cual vive en un pequeño pueblo donde se cuenta la leyenda de la ninfa marina (Maruxaina), los habitantes del pueblo y sus alrededores están divididos en dos bandos: los que creen que la ninfa es buena y los que creen que es mala, Kairy partirá en su busca para descubrirlo.
+**Kairy and the marine nymph** es un videojuego rpg, mundo abierto de aventura y acción en el que controlaremos a una joven llamada Kairy , la cual vive en un pequeño pueblo donde se cuenta la leyenda de la ninfa marina (Maruxaina), los habitantes del pueblo y sus alrededores están divididos en dos bandos: los que creen que la ninfa es buena y los que creen que es mala, Kairy partirá en su busca para descubrirlo.
 
 ## INTERFACES ##
 ### Menú principal ###
@@ -134,7 +134,7 @@ Perspectiva en tercera persona
 ## PERSONAJES ## 
 
 ### Personaje principal ###
-* Kairy: joven protagonista de pelo morado que parte en busca de la ninfa marina con su katana enfundada.
+* **Kairy**: joven protagonista de pelo morado que parte en busca de la ninfa marina con su katana enfundada.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_3.jpg" alt="Kairy" width="500px">
@@ -143,7 +143,7 @@ Perspectiva en tercera persona
 
 ### Enemigos ###
 
-* Habitantes de los pueblos: habrá dos bandos (los que creen que la ninfa es buena y los que no)
+* **Habitantes de los pueblos**: habrá dos bandos (los que creen que la ninfa es buena y los que no)
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos.jpg" alt="Bandos1" width="450px">
@@ -151,21 +151,21 @@ Perspectiva en tercera persona
 </p>
 <p align="center"><i>Ejemplo de bandos</i></p>
 
-* Lobo:
+* **Lobo**:
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Lobos/Lobos.jpg" alt="Lobo" width="500px">
 </p>
 <p align="center"><i>Ejemplo de lobo</i></p>
 
-* Jabalí:
+* **Jabalí**:
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Jabal%C3%ADes/Jabal%C3%AD.jpg" alt="Jabalí" width="500px">
 </p>
 <p align="center"><i>Ejemplo de jabalí</i></p>
 
-* Ciervo:
+* **Ciervo**:
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Ciervos/Ciervo.jpg" alt="Ciervo" width="500px">
@@ -173,7 +173,7 @@ Perspectiva en tercera persona
 <p align="center"><i>Ejemplo de ciervo</i></p>
 
 
-* Jefe final (Maruxaina): el jefe final será la Maruxaina. Tendrás que decidir si la ninfa es mala o buena, si es mala la matarás y si es buena se convertirá en tu amiga. Se localiza en el mundo San Ciprián en unas islas llamadas Os Farallóns.
+* **Jefe final (Maruxaina)**: el jefe final será la Maruxaina. Tendrás que decidir si la ninfa es mala o buena, si es mala la matarás y si es buena se convertirá en tu amiga. Se localiza en el mundo San Ciprián en unas islas llamadas Os Farallóns.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Jefe%20final/Maruxaina.jpg" alt="Maruxaina" width="500px">
@@ -187,20 +187,20 @@ Perspectiva en tercera persona
 
 Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 
-* Gato:
+* **Gato**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_1.jpg" alt="Gato1" width="400px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Gato_2.jpg" alt="Gato2" width="450px">
 </p>
 <p align="center"><i>Ejemplo mascota gato</i></p>
 
-* Zorro:
+* **Zorro**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Zorro_1.jpg" alt="Zorro1" width="500px">
 </p>
 <p align="center"><i>Ejemplo mascota zorro</i></p>
 
-* Perro:
+* **Perro**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mascotas/Perro_1.jpg" alt="Perro1" width="500px">
 </p>
@@ -209,14 +209,14 @@ Las mascotas te acompañan en el viaje y te ayudan a derrotar a los enemigos.
 
 ## OBJETOS ## 
 ### Armas ###
-* Katana:
+* **Katana**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Katanas/Katana_1.png" alt="Katana1" width="500px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Katanas/Katana_2.png" alt="Katana2" width="377px">
 </p>
 <p align="center"><i>Ejemplo katana</i></p>
 
-* Arco:
+* **Arco**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Arcos/Arco_1.png" alt="Arco1" width="227px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Armas/Arcos/Arco_2.png" alt="Arco2" width="500px">
@@ -274,25 +274,25 @@ En los cofres se podrán conseguir armas, armaduras e ingredientes para elaborar
 
 Las monturas se utilizan para recorrer los mundos más deprisa.
 
-* Caballo:
+* **Caballo**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Caballo.png" alt="Caballo" width="300px">
 </p>
 <p align="center"><i>Ejemplo montura caballo</i></p>
 
-* Unicornio:
+* **Unicornio**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Unicornio.png" alt="Unicornio" width="500px">
 </p>
 <p align="center"><i>Ejemplo montura unicornio</i></p>
 
-* Ciervo:
+* **Ciervo**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Ciervo.png" alt="Ciervo" width="300px">
 </p>
 <p align="center"><i>Ejemplo montura ciervo</i></p>
 
-* Lobo:
+* **Lobo**:
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Monturas/Lobo.jpg" alt="Lobo" width="500px">
 </p>
@@ -303,7 +303,7 @@ Las monturas se utilizan para recorrer los mundos más deprisa.
 
 Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ubicada en un mundo diferente:
 
-* Moneda romana: esta reliquia se localiza en el mundo Foz.
+* **Moneda romana**: esta reliquia se localiza en el mundo Foz.
 
 
 <p align="center">
@@ -312,7 +312,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo de moneda</i></p>
 
 
-* Torques: esta reliquia se localiza en el mundo Burela.
+* **Torques**: esta reliquia se localiza en el mundo Burela.
 
 
 <p align="center">
@@ -321,7 +321,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo de torques</i></p>
 
 
-* Figura de Sargadelos: esta reliquia se localiza en el mundo Cervo.
+* **Figura de Sargadelos**: esta reliquia se localiza en el mundo Cervo.
 
 
 <p align="center">
@@ -330,7 +330,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo de figura de Sargadelos</i></p>
 
 
-* Tanzanita: esta reliquia se localiza en el mundo Xove.
+* **Tanzanita**: esta reliquia se localiza en el mundo Xove.
 
 
 <p align="center">
@@ -339,7 +339,7 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo de tanzanita</i></p>
 
 
-* Primer cartel del Resurrection Fest: esta reliquia se localiza en el mundo Viveiro.
+* **Primer cartel del Resurrection Fest**: esta reliquia se localiza en el mundo Viveiro.
 
 
 <p align="center">
@@ -352,13 +352,13 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 
 ### Mecánicas básicas de combate ###
 
-Atacar: Kairy atacará con la katana a sus enemigos.
+**Atacar**: Kairy atacará con la katana a sus enemigos.
 
-Defensa: Kairy esquivará los ataques para defenderse.
+**Defensa**: Kairy esquivará los ataques para defenderse.
 
 ### Habilidades ### 
 
-Kairy tendrá un árbol de habilidades en el que se podrá mejorar características como la salud, maná, defensa y ataque.
+**Kairy **tendrá un árbol de habilidades en el que se podrá mejorar características como la salud, maná, defensa y ataque.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="400px">
@@ -374,28 +374,28 @@ Kairy tendrá un árbol de habilidades en el que se podrá mejorar característi
 </p>
 <p align="center"><i>Ejemplo mundos</i></p>
 
-* Foz: el mundo de la nieve.
+* **Foz**: el mundo de la nieve.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Nieve.jpg" alt="Nieve" width="500px">
 </p>
 <p align="center"><i>Ejemplo mundo nieve</i></p>
 
-* Burela: el mundo del pantano.
+* **Burela**: el mundo del pantano.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Pantano.jpg" alt="Pantano" width="500px">
 </p>
 <p align="center"><i>Ejemplo mundo pantano</i></p>
 
-* Cervo: el mundo del bosque.
+* **Cervo**: el mundo del bosque.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Bosque.jpg" alt="Bosque" width="500px">
 </p>
 <p align="center"><i>Ejemplo mundo bosque</i></p>
 
-* San Ciprián: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
+* **San Ciprián**: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="450px">
@@ -404,14 +404,14 @@ Kairy tendrá un árbol de habilidades en el que se podrá mejorar característi
 <p align="center"><i>Ejemplo mundo océano y lugar donde vive la ninfa (Os Farrallóns)</i></p>
 
 
-* Xove: el mundo del desierto.
+* **Xove**: el mundo del desierto.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Desierto.jpeg" alt="Desierto" width="500px">
 </p>
 <p align="center"><i>Ejemplo mundo desierto</i></p>
 
-* Viveiro: el mundo de la ciudad.
+* **Viveiro**: el mundo de la ciudad.
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Ciudad.jpg" alt="Ciudad" width="500px">
@@ -422,11 +422,11 @@ Kairy tendrá un árbol de habilidades en el que se podrá mejorar característi
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
 
-Cuenta la leyenda que en las islas de Os Farallóns tiene su morada una ninfa marina con cuerpo de mujer y cola de pez. Se cree que tiene un palacio submarino entre algas, corales, lámparos y percebes, que algunos días galernosos de invierno y otros momentos de lluvia y viento que surgen de repente, se deja ver, majestuosa y dicharachera sobre la isla Sombriza, o en las cuevas de Juan el Viejo, siempre hilando con su huso sobre la roca.
+Cuenta la leyenda que en las islas de Os Farallóns tiene su morada una ninfa marina (Maruxaina) con cuerpo de mujer y cola de pez. Se cree que tiene un palacio submarino entre algas, corales, lámparos y percebes, que algunos días galernosos de invierno y otros momentos de lluvia y viento que surgen de repente, se deja ver, majestuosa y dicharachera sobre la isla Sombriza, o en las cuevas de Juan el Viejo, siempre hilando con su huso sobre la roca.
 
 A veces se muestra como una hermosa doncella de largos y rubios cabellos, que con sus cantos atrae y enamora a los marineros. En otras ocasiones se muestra como una fea bruja de ojos hundidos que parece quererte atrapar con sus manos de dedos largos y esmirriados. Las intenciones que tiene esta Nereida se interpretan de varias formas. 
 
 Hay quien dice que es buena, que avisa de los temporales y de los peligros que guarda el mar debajo de su oleaje engañoso. Pero también hay quién asegura que su intención es siniestra, que tiene envidia de las mujeres de los marineros porque conoce la felicidad hogareña que disfrutan durante el invierno, cuando los barcos están resguardados en el estuario del río.
 
-Kairy, una joven de un pueblo pequeño, partirá en la búsqueda de la ninfa marina para resolver la leyenda. 
+**Kairy**, una joven de un pueblo pequeño, partirá en la búsqueda de la ninfa marina para resolver la leyenda. 
 
