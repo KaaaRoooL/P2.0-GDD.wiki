@@ -124,7 +124,12 @@ Perspectiva en tercera persona
 ## PERSONAJES ## 
 
 ### Personaje principal ###
-* Kairy:
+* Kairy: joven protagonista de pelo morado que parte en busca de la ninfa marina con su katana enfundada.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Kena%20Bridge%20of%20Spirits/Kena_3.jpg" alt="Kairy" width="500px">
+</p>
+<p align="center"><i>Ejemplo personaje Kairy</i></p>
 
 ### Enemigos ###
 
@@ -305,22 +310,26 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo de cartel</i></p>
 
 
-
- 
-
 ## SISTEMA DE COMBATE ## 
 
-### Mecánicas básicas de combate ### 
+### Mecánicas básicas de combate ###
+
+Atacar: Kairy atacará con la katana a sus enemigos.
+Defensa: Kairy esquivará los ataques para defenderse.
 
 ### Habilidades ### 
+
+Kairy tendrá un árbol de habilidades en el que se podrá mejorar características como la salud, maná, defensa y ataque.
+
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades.jpg" alt="ArbolHabilidades" width="400px">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Habilidades/Arbol_Habilidades_2.jpg" alt="ArbolHabilidades2" width="400px">
 </p>
 <p align="center"><i>Ejemplo árbol habilidades</i></p>
 
-## MUNDOS ## 
 
+
+## MUNDOS ## 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundos.jpg" alt="Mundos" width="500px">
 </p>
