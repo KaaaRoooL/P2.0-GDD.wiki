@@ -230,13 +230,47 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 
 * Moneda romana: esta reliquia se localiza en el mundo Foz.
 
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Monea.jpg" alt="Moneda" width="500px">
+</p>
+<p align="center"><i>Ejemplo de moneda</i></p>
+
+
 * Torques: esta reliquia se localiza en el mundo Burela.
+
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Torques.jpg" alt="Torques" width="500px">
+</p>
+<p align="center"><i>Ejemplo de torques</i></p>
+
 
 * Figura de Sargadelos: esta reliquia se localiza en el mundo Cervo.
 
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Figura.jpg" alt="Figura" width="500px">
+</p>
+<p align="center"><i>Ejemplo de figura de Sargadelos</i></p>
+
+
 * Tanzanita: esta reliquia se localiza en el mundo Xove.
 
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Tanzanita.jpg" alt="Tanzanita" width="500px">
+</p>
+<p align="center"><i>Ejemplo de tanzanita</i></p>
+
+
 * Primer cartel del Resurrection Fest: esta reliquia se localiza en el mundo Viveiro.
+
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Reliquias/Cartel.jpg" alt="Cartel" width="400px">
+</p>
+<p align="center"><i>Ejemplo de cartel</i></p>
 
 
 
@@ -254,10 +288,54 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 <p align="center"><i>Ejemplo árbol habilidades</i></p>
 
 ## MUNDOS ## 
+
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundos.jpg" alt="Mundos" width="500px">
 </p>
 <p align="center"><i>Ejemplo mundos</i></p>
+
+* Foz: el mundo de la nieve.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Nieve.jpg" alt="Nieve" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo nieve</i></p>
+
+* Burela: el mundo del pantano.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Pantano.jpg" alt="Pantano" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo pantano</i></p>
+
+* Cervo: el mundo del bosque.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Bosque.jpg" alt="Bosque" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo bosque</i></p>
+
+* San Ciprián: el mundo del océano.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo océano</i></p>
+
+
+* Xove: el mundo del desierto.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Desierto.jpeg" alt="Desierto" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo desierto</i></p>
+
+* Viveiro: el mundo de la ciudad.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Ciudad.jpg" alt="Ciudad" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo ciudad</i></p>
 
 
 
