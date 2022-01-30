@@ -52,7 +52,19 @@ Es un juego de acción y aventuras que se juega desde una perspectiva en tercera
 
 El jugador tiene la tarea de recolectar pequeños compañeros espirituales conocidos como Rot. Pueden ser dirigidos para completar tareas, como mover objetos, tomar ciertas formas o distraer a los enemigos. El jugador debe dañar a los enemigos para reunir el coraje suficiente antes de que Rot pueda unirse a las batallas. Dirigir a Rot para completar una tarea durante la batalla gastará coraje, que se puede recuperar al continuar atacando a los enemigos y recolectar el coraje perdido.
 
+## Assassin's Creed: Odyssey ##
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Odyssey/ACO1.jpg" alt="ACV1" width="420px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Assassin's%20Creed%20Odyssey/ACO2.jpg" alt="ACV2" width="420px">
+</p>
 
+**Assassin's Creed: Odyssey** es un videojuego desarrollado por Ubisoft Quebec y publicado por Ubisoft. 
+
+Está ambientado dentro de los años 431 a 422 AC, narra una historia acerca de la Guerra del Peloponeso entre Atenas y Esparta, concretamente en la Antigua Grecia, cuna de la civilización occidental. El personaje se enfrentará a una secta extremista y hambrienta de poder que desea unificar Grecia en una sola nación a su imagen, y también a numerosas criaturas mitológicas del folclore griego.
+
+El personaje jugador es un mercenario griego y un descendiente del rey espartano Leonidas I. Heredan su lanza rota, que se forja en una espada para convertirse en un arma que otorga al jugador habilidades especiales en combate. El juego utiliza un sistema de árbol de habilidades que permite al jugador desbloquear nuevas habilidades. Los tres árboles de habilidades son "Cazador", que se centra en los ataques a distancia mediante el uso de un arco y flecha, "Guerrero", que se centra en el combate basado en armas (espadas, lanzas, hachas, etc.) y "Asesino", que se centra en sigilo y derribos silenciosos.
+
+Assassin's Creed: Odyssey presenta nuevamente el combate naval, con el jugador teniendo acceso a buques de guerra de la era helenística para explorar el Mar Egeo. El conflicto entre Atenas y Esparta se representa a través de un "Sistema de Guerra" que permite a los jugadores tomar contratos de mercenarios y participar en diferentes batallas a gran escala contra facciones hostiles. El sistema de guerra puede cambiar la influencia de una facción sobre una región.
 
 # 3. DISEÑO DEL VIDEOJUEGO # 
 ## VISIÓN GENERAL DEL JUEGO ## 
@@ -85,8 +97,6 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 ### Condiciones de victoria y derrota ###
 
 El juego terminará cuando encuentres a la ninfa marina y decidas si es buena o mala, para esto habrá que encontrar las cinco reliquias, cada una ubicada en un mundo diferente.
-
-Se perderá cuando los enemigos maten a Kairy.
 
 
 ## MECÁNICAS BÁSICAS ## 
@@ -133,7 +143,35 @@ Perspectiva en tercera persona
 
 ### Enemigos ###
 
-* 
+* Habitantes de los pueblos: habrá dos bandos (los que creen que la ninfa es buena y los que no)
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos.jpg" alt="Bandos1" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Bandos/Bandos2.jpg" alt="Bandos2" width="454px">
+</p>
+<p align="center"><i>Ejemplo de bandos</i></p>
+
+* Lobo:
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Lobos/Lobos.jpg" alt="Lobo" width="500px">
+</p>
+<p align="center"><i>Ejemplo de lobo</i></p>
+
+* Jabalí:
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Jabal%C3%ADes/Jabal%C3%AD.jpg" alt="Jabalí" width="500px">
+</p>
+<p align="center"><i>Ejemplo de jabalí</i></p>
+
+* Ciervo:
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Enemigos/Ciervos/Ciervo.jpg" alt="Ciervo" width="500px">
+</p>
+<p align="center"><i>Ejemplo de ciervo</i></p>
+
 
 * Jefe final (Maruxaina): el jefe final será la Maruxaina. Tendrás que decidir si la ninfa es mala o buena, si es mala la matarás y si es buena se convertirá en tu amiga. Se localiza en el mundo San Ciprián en unas islas llamadas Os Farallóns.
 
@@ -384,5 +422,9 @@ Kairy tendrá un árbol de habilidades en el que se podrá mejorar característi
 
 # 4. RESUMEN DEL ARGUMENTO Y TRASFONDO # 
 
+Cuenta la leyenda que en las islas de Os Farallóns tiene su morada una ninfa marina con cuerpo de mujer y cola de pez. Se cree que tiene un palacio submarino entre algas, corales, lámparos y percebes, que algunos días galernosos de invierno y otros momentos de lluvia y viento que surgen de repente, se deja ver, majestuosa y dicharachera sobre la isla Sombriza, o en las cuevas de Juan el Viejo, siempre hilando con su huso sobre la roca.
 
+A veces se muestra como una hermosa doncella de largos y rubios cabellos, que con sus cantos atrae y enamora a los marineros. En otras ocasiones se muestra como una fea bruja de ojos hundidos que parece quererte atrapar con sus manos de dedos largos y esmirriados. Las intenciones que tiene esta Nereida se interpretan de varias formas. 
+
+Hay quien dice que es buena, que avisa de los temporales y de los peligros que guarda el mar debajo de su oleaje engañoso. Pero también hay quién asegura que su intención es siniestra, que tiene envidia de las mujeres de los marineros porque conoce la felicidad hogareña que disfrutan durante el invierno, cuando los barcos están resguardados en el estuario del río.
 
