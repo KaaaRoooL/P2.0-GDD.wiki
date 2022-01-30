@@ -98,7 +98,7 @@ Perspectiva en tercera persona
 
 <p align="center">
 <img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Controles/PS5.png" alt="PS5" width="400px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Controles/Mando.jpg" alt="Mando" width="500px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Controles/Mando.jpg" alt="Mando" width="400px">
 </p>
 
 * **X**: saltar.
