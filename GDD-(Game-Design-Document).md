@@ -84,6 +84,10 @@ Kairy and the marine nymph es un videojuego rpg, mundo abierto de aventura y acc
 
 ### Condiciones de victoria y derrota ###
 
+El juego terminará cuando encuentres a la ninfa marina y decidas si es buena o mala, para esto habrá que encontrar las cinco reliquias, cada una ubicada en un mundo diferente.
+
+Se perderá cuando los enemigos maten a Kairy.
+
 
 ## MECÁNICAS BÁSICAS ## 
 
