@@ -299,6 +299,58 @@ Las monturas se utilizan para recorrer los mundos más deprisa.
 <p align="center"><i>Ejemplo montura lobo</i></p>
 
 
+### Mundos ### 
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundos.jpg" alt="Mundos" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundos</i></p>
+
+* **Foz**: el mundo de la nieve.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Nieve.jpg" alt="Nieve" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo nieve</i></p>
+
+* **Burela**: el mundo del pantano.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Pantano.jpg" alt="Pantano" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo pantano</i></p>
+
+* **Cervo**: el mundo del bosque.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Bosque.jpg" alt="Bosque" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo bosque</i></p>
+
+* **San Ciprián**: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="450px">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Os%20Farall%C3%B3ns.jpg" alt="Farallóns" width="382px">
+</p>
+<p align="center"><i>Ejemplo mundo océano y lugar donde vive la ninfa (Os Farrallóns)</i></p>
+
+
+* **Xove**: el mundo del desierto.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Desierto.jpeg" alt="Desierto" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo desierto</i></p>
+
+* **Viveiro**: el mundo de la ciudad.
+
+<p align="center">
+<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Ciudad.jpg" alt="Ciudad" width="500px">
+</p>
+<p align="center"><i>Ejemplo mundo ciudad</i></p>
+
+
+
 ### Reliquias ###
 
 Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ubicada en un mundo diferente:
@@ -366,57 +418,6 @@ Se necesitan cinco reliquias para poder encontrar a la ninfa marina, cada una ub
 </p>
 <p align="center"><i>Ejemplo árbol habilidades</i></p>
 
-
-
-## MUNDOS ## 
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundos.jpg" alt="Mundos" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundos</i></p>
-
-* **Foz**: el mundo de la nieve.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Nieve.jpg" alt="Nieve" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundo nieve</i></p>
-
-* **Burela**: el mundo del pantano.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Pantano.jpg" alt="Pantano" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundo pantano</i></p>
-
-* **Cervo**: el mundo del bosque.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Bosque.jpg" alt="Bosque" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundo bosque</i></p>
-
-* **San Ciprián**: el mundo del océano. En este mundo vive la ninfa marina, en unas islas llamadas Os Farallóns.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Oc%C3%A9ano.jpg" alt="Océano" width="450px">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Os%20Farall%C3%B3ns.jpg" alt="Farallóns" width="382px">
-</p>
-<p align="center"><i>Ejemplo mundo océano y lugar donde vive la ninfa (Os Farrallóns)</i></p>
-
-
-* **Xove**: el mundo del desierto.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Desierto.jpeg" alt="Desierto" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundo desierto</i></p>
-
-* **Viveiro**: el mundo de la ciudad.
-
-<p align="center">
-<img src="https://github.com/KaaaRoooL/P2.0-GDD/blob/main/GDD%20images/Mundos/Mundo%20Ciudad.jpg" alt="Ciudad" width="500px">
-</p>
-<p align="center"><i>Ejemplo mundo ciudad</i></p>
 
 
 
